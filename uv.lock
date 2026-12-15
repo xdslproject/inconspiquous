@@ -687,7 +687,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "filecheck", marker = "extra == 'dev'", specifier = ">=1.0.1" },
-    { name = "lit", marker = "extra == 'dev'", specifier = "<23.1.6" },
+    { name = "lit", marker = "extra == 'dev'", specifier = "<23.1.9" },
     { name = "pre-commit", marker = "extra == 'dev'", specifier = "==4.7.0" },
     { name = "pre-commit", marker = "extra == 'dev'", specifier = ">=4.0.0,<5.0.0" },
     { name = "psutil", marker = "extra == 'dev'", specifier = ">=6.0.0" },
@@ -757,11 +757,11 @@ wheels = [
 
 [[package]]
 name = "lit"
-version = "23.1.5"
+version = "23.1.8"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/9f/7c/b268058aacea46e3479ea53b5ce84acbbf6491d993a86e51bfe4186cb5e4/lit-23.1.5.tar.gz", hash = "sha256:532fac852fb0ed7359fee63978ea9212c2bb15541f0966625a7d3c9be5a9df89", size = 199642, upload-time = "2026-11-03T10:31:55.559Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ee/fa/454e3ed2547f23201c0fdac892d9a65f4599e13ecf8bea2807732f7540ee/lit-23.1.8.tar.gz", hash = "sha256:4cb9d28d25faf126725220b32fb2a80a308e9c75851f230ad13640caf4026304", size = 199640, upload-time = "2026-12-15T10:36:36.828Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/24/66/44189611ae65ad3ec68f656720d80c96e24eac940e518e41777f3339084a/lit-23.1.5-py3-none-any.whl", hash = "sha256:12f75fc36013a136cd065e4c431291fdb9243acf308c2a082ede1e23b50865c0", size = 111216, upload-time = "2026-11-03T10:31:53.996Z" },
+    { url = "https://files.pythonhosted.org/packages/4e/5e/d82e1f8518c140ac66caf317e647036f430776e5b1ef8edba17f855985b4/lit-23.1.8-py3-none-any.whl", hash = "sha256:362de728f61b9c8f77c85d3fdb329ea1bba6bc2c1903889644bfbc659b36e4a9", size = 111219, upload-time = "2026-12-15T10:36:35.549Z" },
 ]
 
 [[package]]
